@@ -1,6 +1,10 @@
-# ProjectPilot — Universal Academic & Technical Document Prompt System
+# WriteSphere
 
-A reusable prompt library for creating university assignments, lab reports, research papers, project documentation, technical reports, presentations, and more.
+### One Toolkit. Every Document.
+
+An organized collection of universal AI prompts, templates,
+and workflows for creating professional academic, technical,
+research, and university documents.
 
 ## Quick start
 1. Choose the relevant prompt from `prompts/`.
